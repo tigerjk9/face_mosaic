@@ -1,0 +1,4 @@
+# 얼굴 찾기(CascadeClassifier)가 들어 있는 OpenCV 4.x를 씁니다. (opencv-python 5.x 기본 패키지에는 빠져 있습니다)
+# opencv-contrib-python 5.x 에도 들어 있어서 그것을 써도 됩니다.
+opencv-python>=4.5,<5
+numpy
